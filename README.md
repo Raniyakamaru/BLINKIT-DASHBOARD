@@ -31,13 +31,14 @@ The goal of the BlinkIT Grocery Sales Analysis project is to analyze grocery sal
 - Designed a consolidated Excel dashboard.
 
 ## 4. KPI definitions
-Total Sales                                   ₹1,201,681.49         Total revenue generated from all products                             SUM(Sales)
-Average Sales Value                           ₹140.99.              Average sales value per dataset record                                AVERAGE(Sales)
-Average Product Visibility                    0.066132041           Average visibility of products                                        AVERAGE(Item Visibility)
-Top 4 Categories' Sales                       ₹608,093.41           Combined sales of the four highest-performing categories              SUM(Sales of Top 4 Categories)
-Top 4 Categories' Sales Percentage            51%                   Percentage of total sales contributed by the top four categories      (Top 4 Categories' Sales / Total Sales) × 100
-Remaining Categories' Sales                   ₹593,588.08           Combined sales of the remaining categories                            Total Sales − Top 4 Categories' Sales
-Remaining Categories' Sales Percentage        49%                   Percentage of sales contributed by the remaining categories           CORREL(Item Visibility Range, Sales Range)
+- Total Sales :  ₹1,201,681.49 : Total revenue generated from all products: SUM(Sales)
+- Average Sales Value  : ₹140.99 : Average sales value per dataset record: AVERAGE(Sales)
+- Average Product Visibility : 0.066132041 : Average visibility of products :AVERAGE(Item Visibility)
+- Top 4 Categories' Sales : ₹608,093.41 : Combined sales of the four highest-performing categories: SUM(Sales of Top 4 Categories)
+- Top 4 Categories' Sales Percentage: 51% :  Percentage of total sales contributed by the top four categories :(Top 4 Categories' Sales / Total Sales) × 100
+- Remaining Categories' Sales: ₹593,588.08: Combined sales of the remaining categories : Total Sales − Top 4 Categories' Sales
+- Remaining Categories' Sales Percentage: 49% :Percentage of sales contributed by the remaining categories
+- CORREL(Item Visibility Range, Sales Range)
 
 ## 5. Dashboard Preview
 <img width="752" height="332" alt="SUPERMARKET SALES DASHBOARD" src="https://github.com/user-attachments/assets/ba728afd-ca07-4bce-b987-4e4c1d6fbcd2" />
